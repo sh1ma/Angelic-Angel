@@ -107,3 +107,7 @@ Angelic Angel implements a Firefox-compatible reconnection strategy:
 ## License
 
 MIT
+
+## Agent skill
+
+An [Agent Skills](https://agentskills.io) playbook for AI agents (Meta Muse / Muse Code, Claude Code, Codex, …) lives at [`.agents/skills/angelic-angel/SKILL.md`](.agents/skills/angelic-angel/SKILL.md). Muse Code picks it up automatically from a trusted clone; for the Muse app, paste the file into a chat and ask it to remember the skill.
