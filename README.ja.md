@@ -107,3 +107,7 @@ Angelic Angel は Firefox 互換の再接続戦略を実装しています:
 ## ライセンス
 
 MIT
+
+## エージェント用スキル
+
+AI エージェント（Meta Muse / Muse Code、Claude Code、Codex など）向けの [Agent Skills](https://agentskills.io) 形式のプレイブックを [`.agents/skills/angelic-angel/SKILL.md`](.agents/skills/angelic-angel/SKILL.md) に置いています。Muse Code は信頼済みのクローンから自動で読み込みます。Muse アプリでは、このファイルをチャットに貼って「このスキルを覚えて」と頼んでください。
